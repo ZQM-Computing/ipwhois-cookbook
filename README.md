@@ -27,6 +27,10 @@ A **ipwhois cookbook** — WHOIS and RDAP lookups from Python. Wave-10 tool on N
 
 Developers who resolve IP ownership and network data programmatically.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
