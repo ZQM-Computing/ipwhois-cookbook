@@ -31,6 +31,8 @@ Developers who resolve IP ownership and network data programmatically.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+See also [RDAP lookup and rate-limit handling](docs/rdap-lookup-and-rate-limit-handling.md) for workflow, configuration, validation, and failure-mode guidance.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
